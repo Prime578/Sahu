@@ -20,12 +20,12 @@
 
 <p align="center" style="font-family: 'Segoe UI', sans-serif; font-weight: bold;">
   <span style="font-size: 32px; font-weight: 700; color:#00A8FF;">
-    SHAHADAT CHAT BOT
+    Samir CHAT BOT
   </span>
   
 
   <span style="font-size: 22px; font-weight: 700; color:#FF8A00;">
-    Developed By SHAHADAT SAHU
+    Developed By Ry Samir 
   </span>
 </p>
 
@@ -242,9 +242,9 @@ module.exports.config = {
 
 | তথ্য | বিবরণ |
 | :--- | :--- |
-| **Name** | **SHAHADAT SAHU** |
+| **Name** | **Ry Samir** |
 | **Age** | 18+ |
-| **Location** | KHAGRACHARI, BANGLADESH |
+| **Location** | Tangail, BANGLADESH |
 | **Role** | STUDENT • DEVELOPER |
 
 </div>
