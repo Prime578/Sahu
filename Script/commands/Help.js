@@ -1,4 +1,4 @@
-const fs = require("fs-extra");
+⁷const fs = require("fs-extra");
 const request = require("request");
 const path = require("path");
 
@@ -30,10 +30,7 @@ module.exports.languages = {
 };
 
 const helpImages = [
-  "https://i.imgur.com/cwd64Av.jpeg",
-  "https://i.imgur.com/hPtliXo.jpeg",
-  "https://i.imgur.com/L7txp4M.jpeg",
-  "https://i.imgur.com/5dG8PS5.jpeg"
+  "https://files.catbox.moe/4su6th.gif"
 ];
 
 function getPrefix(threadID) {
@@ -126,7 +123,7 @@ function getCommandInfo(command, prefix, botName) {
 
 ⚙️ 𝗣𝗿𝗲𝗳𝗶𝘅: ${prefix}
 🤖 𝗕𝗼𝘁 𝗡𝗮𝗺𝗲: ${botName}
-🌸 𝗢𝘄𝗻𝗲𝗿: SHAHADAT SAHU`;
+🌸 𝗢𝘄𝗻𝗲𝗿: Ry Samir `;
 }
 
 module.exports.run = function ({
@@ -232,7 +229,7 @@ ${msg}
 ┃ 🤖 Bot Name:
 ┃ ${botName}
 ┃ 🔰 Owner:
-┃ 𝐒𝐇𝐀𝐇𝐀𝐃𝐀𝐓 𝐒𝐀𝐇𝐔
+┃ Ry Samir 
 ╰━━━━━━━━━━━━━━━━╯`;
 
   sendMessage(
