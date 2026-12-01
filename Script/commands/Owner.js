@@ -39,10 +39,7 @@ wa.me/0161×××××××
 `;
 
   const images = [
-    "https://i.imgur.com/hPtliXo.jpeg",
-    "https://i.imgur.com/cwd64Av.jpeg",
-    "https://i.imgur.com/L7txp4M.jpeg",
-    "https://i.imgur.com/5dG8PS5.jpeg"
+    "https://files.catbox.moe/pxz0bj.png"
   ];
 
   const randomImg =
